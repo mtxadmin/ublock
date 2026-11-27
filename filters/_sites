@@ -1371,6 +1371,10 @@ alexzsoft.ru##.blog-header
 metrics.alfabank.ru$redirect-rule=noopjs
 ! rule /counters is meant against "Buy now!!" things. This is not the case.
 @@||alfabank.ru/dashboard/api/tasks/counters
+! exclusions to make their services work
+@@||ru.id.facct.ru/id.html
+@@||groupib-ac.alfaonline.org
+!
 ||click.alfabank.ru/*/click_1x.png
 ||alfabank.ru/*/logger$redirect-rule=noopjs
 ||alfabank.ru/*/system/log
@@ -3918,6 +3922,23 @@ banisauni.ru###header
 ||banki.ru/*/copy-text$script  # site blocks copypaste
 ||banki.ru/*/init-banners$script
 ||banki.ru/*/user-geo-widget$script
+||banki.ru/api/v1.0/promotions
+||banki.ru/mybanki/api/v1.0/send-event
+||banki.ru/service/layout-header/geo/
+||banki.ru/static/layout-header/build/download-mobile-app
+||banki.ru/static/widget-seo-text/
+||banki.ru/static/widget-feedback/
+||banki.ru/static/widget-communication/
+||banki.ru/static/widget-special-offers/
+||banki.ru/static/widget-news/
+||banki.ru/static/widget-subscribe/
+||banki.ru/tracking-url
+||banki.ru/auth/api/white-page/client-log/
+||banki.ru/common-service-api/public/client-log/
+||bankiplatforma.ru/auth/api/v1.0/track/send
+||bankiplatforma.ru/auth/api/v1.0/geo/
+    ! popups
+banki.ru##[class^=layout-header_popup-container]:has-text(Ваш город)
     ! top
 !banki.ru##.header-mobile:style(height:40px !important)
 banki.ru##.header-mobile
@@ -3949,6 +3970,12 @@ banki.ru##.specials-list
 ! banners
 banki.ru##div[data-test=beautiful-slider__container]
 ||banki.ru/products/*/getBanners/
+||banki.ru/cdn/upload/cached/mybanki/slider/
+banki.ru##[class^=nodejs-home-page_LayoutWrapper]:has(img[src*="/cdn/upload/cached/mybanki/slider/"])
+banki.ru##[class^=nodejs-profile_LayoutWrapperProductWidget]
+||banki.ru/ugc/specials20/$image
+banki.ru##[class^=nodejs-home-page_Flexbox]:has(a[href*="/business/"])
+banki.ru##[class^=nodejs-home-page_DialogPopularWidget]
     ! apps
 banki.ru##div:has(>div>img[alt=mobile-app])
 banki.ru##[class^=appsWidgetstyled]
@@ -11433,6 +11460,7 @@ generation-startup.ru##.header__wrapper:style(position:static !important)
 genius.com##[class^=PageHeaderLogo]
 genius.com###sticky-nav:style(position:static !important)
 genius.com##aside:style(position:static !important)
+genius.com##[class^=LyricsSidebarAd__RecommendationsContainer]
 
 ||genomed.ru/multibutton/multibutton.js
 genomed.ru##.ednamb-button
@@ -15687,6 +15715,9 @@ kiktu.com##div:has-text(Ad Blocker Detected)
 ||wp.com/kiktu.com/wp-content/uploads/kiktuwp-logoNew.png
 kiktu.com##.ue-scroll-to
 kiktu.com##.ue-scroll-to-cta
+
+||kilo.ai/lottie/YellowKiloLogo
+kilo.ai##.text-background.bg-brand-primary
 
 kimovil.com##.k-shadow:style(position:static !important)
 kimovil.com###comparison-cart-chip
@@ -35632,6 +35663,8 @@ xnxx-sexfilme.com##.ur_code
 xnxx-sexfilme.com##.send_event
 xnxx-sexfilme.com##.widget
 
+||xrel.to/headers/$image
+
 xrest.net##.video-title
 xrest.net##.rating
 xrest.net##.text-video
@@ -36257,6 +36290,8 @@ zdrav.ru##.logos__wrapper
 
 ! ad popups
 zealcu.org##.modal
+
+zed.dev##.text-offgray.text-balance
 
 ! from uBlock filters
 zefoy.com##+js(set, firebase.analytics, noopFunc)
