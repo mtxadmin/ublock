@@ -172,6 +172,7 @@ mm.ru##.seller-container:style(position:static !important)
 !||ozone.ru/assets/*/vendor-vue.js  # внутри скрипта вызывается destroy и удаляется иконка favorites. Хз, что с этим делать
 !||ozone.ru/assets/cms-desktop-top-bar - don't
 ||ozone.ru/s3/*/clickBanner
+||ozone.ru/s3/cms/*/top_author_decoration.png
 !
 ! Этот скрипт показывает адрес доставки в заголовке. Но заодно он запрашивает location постоянно. Задолбало.
 ||ozone.ru/assets/*/addressBookMap-all-addressbook-bar.js$redirect=noopjs
@@ -265,6 +266,7 @@ ozon.*##[class="vue-portal-target"]:has-text(Успейте получить б�
 ozon.*##[data-testid="notice-modal-paranja"]:has-text(/Без переплат|по кредитной карте|За покупки картой|до 100% расходов|/)
 ozon.*##[data-testid="notice-modal-paranja"]:has(button:has-text(Оформить карту))
 ozon.*##div:has-text(/^Бесплатная Ozon Карта$/)
+ozon.*##div.tsCompactControl500Medium:has-text(Бесплатная Карта)
     ! banners and promos
 ||ozone.ru/assets/*-banner$script
 ||ozon.ru/graphics/img/  # from Ru AdList
