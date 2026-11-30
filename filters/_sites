@@ -9108,20 +9108,24 @@ eldorado.ru##.fixedApplied:style(position:static !important)
 eldorado.ru##.q-fixed-item:style(position:static !important)
 eldorado.ru##.fixedScroll:style(position:static !important)
 eldorado.ru##.header-main-logo
-eldorado.ru##*:matches-css(position:fixed)
+!eldorado.ru##*:matches-css(position:fixed)  # 2026: deprecated, hides all content
 blog.eldorado.ru##.prm-header
     ! popups
 eldorado.ru##header div:matches-css(position:absolute):has-text(Ваш регион)
+eldorado.ru##[class^="_provider_"]
     ! banners and promos
 eldorado.ru##div[data-dy=BannerListingPromo] ~ div
 eldorado.ru##.setOfThree.setConstructor.kit
 eldorado.ru##.q-slider-parent:has(.q-services-header)
+eldorado.ru##[data-testid="dti-products-of-the-day"]
     ! brands list
 eldorado.ru##.js-slider-brands
 eldorado.ru##.q-slider-brands
     ! marketing prices
 eldorado.ru##.product-box-price__old
 eldorado.ru##.product-box-price > .product-box-price__text
+    ! labels
+eldorado.ru##[class^=_zoneBottom_]
     ! other
 eldorado.ru##.usersReviewsListItemInnerContainer > .middleBlockItem > p > b:has-text(/^0 человек считают этот отзыв полезным/)
 eldorado.ru##.slick-slider
@@ -20269,16 +20273,29 @@ mvexpo.ru##.head
 
 ||mvideo.ru/*/promo_label$image
 ||mvideo.ru/media/AppDynJsv2/  # adrum
+||mvideo.ru/api/v1/events
+!||mvideo.ru/bff/ - too broad
+||mvideo.ru/bff/location
+||mvideo.ru/bff/ff/
+||mvideo.ru/bff/banners/
+||mvideo.ru/bff/shelf/advert
+||mvideo.ru/chat-widget-sw.js
+||yandexcloud.net/web-prod1-site-assets/site_chat_widget/
+||mvideo.ru/icc-chat/users/api/v1/customer/web-call-auth
     ! header
 mvideo.ru##.pdp-header__sticky-bar
 mvideo.ru##.location-icon_animated
 mvideo.ru##.logo__wrapper
+mvideo.ru##.layout__header:style(position:static !important)
     ! popups
 mvideo.ru##.promo-configurator-side-panel
 mvideo.ru##.promo-configurator-side-panel__overlay
 mvideo.ru##.article__buttons
 mvideo.ru##.tooltipster-sidetip-geolocation
 mvideo.ru##.location-tooltip
+mvideo.ru##.dialog-container:has(mvid-confirm-location-dialog)
+mvideo.ru##.mui-drawer-backdrop
+mvideo.ru##body > div > div:has(>.mui-drawer-backdrop)
     ! banners and promos
 mvideo.ru##.insider-banner
 ||mvideo.ru/media/SmallBanners/
@@ -20295,6 +20312,9 @@ mvideo.ru##.c-pdp-price__economy
 mvideo.ru##.c-pdp-price__discount
 mvideo.ru##.personal-prices-button
 mvideo.ru##.specs-price__grid
+    ! labels
+mvideo.ru##.regular-badge
+mvideo.ru##.mbonus-badge
     ! other
 mvideo.ru##.highlighted-text-message
 mvideo.ru##.authorize.review-ext-create-row
