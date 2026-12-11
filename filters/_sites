@@ -1436,6 +1436,11 @@ alfabank.ru##[data-test-id="advice-banner-content"]
 !alfabank.ru##section:has(>button:has-text(К вашей карте за минуту))
 alfabank.ru##section:has(>button:has-text(Альфа-Смарт))
 alfabank.ru##section:has(>button:has-text(/Зарплата каждый день|Деньги подешевели/))
+alfabank.ru##[data-test-id="container-widget"]:has(h4:has-text(/^(Зарплата|Зарплата каждый день|Деньги за рекомендации|Инвестиции)$/))
+alfabank.ru##[data-test-id="container-title"]:has(h4:has-text(/^(Зарплата|Зарплата каждый день|Деньги за рекомендации|Инвестиции)$/))
+alfabank.ru##[data-sdui-element="ConstraintWrapper"]:has-text(/до\sзарплаты/)
+||alfabank.ru/mobile/s3/static/public/Main-Button-Default.png$image
+||alfaonline.servicecdn.ru/public/s3/static/autorefill-plus/$image
 !
 ! ранее (позднее при изменениях зацепила нужное)
 !alfabank.ru##[data-test-id^="product-view-component"]:has-text(/Не ждите|Первое снятие бесплатно|Зарплата уже сегодня|Одобрили кредитную карту/)
@@ -3076,6 +3081,8 @@ autopeople.ru##.sgn
 autopiter.ru##.ReactModalPortal:has([class^=PriceLevelWarningModal])
 autopiter.ru##[class*=oldBrowser]
 autopiter.ru##[class^=NewUserNotices]
+autopiter.ru##[class^=PriceLevelWarningModal]
+autopiter.ru##[class^=Modal__overlay]
 
 ||autopodolsk.ru/*/bmv$image
 autopodolsk.ru##.logo__link
@@ -10487,6 +10494,8 @@ flagma.cz##.mainpage-post
 
 ||flammlin.com/*/cropped-Background.jpg
 
+flaresolverr.com##.arzbf-popup
+
 ||fleeg.com/wp-content/themes/fleeg/custom/js/adiciona_link_copy.js  # site block copypaste
 
 ! stick moving sidebar
@@ -13950,8 +13959,10 @@ iab.ru##.clients
 iafd.com##.castbox:has(a[href*="/gender=m/"])
 
 ||iamcook.ru/images/backtoparrow.png
+||iamcook.ru/images/recipe/tg-banner$image
 iamcook.ru###bt
 iamcook.ru##.toppanel:style(position:static !important)
+iamcook.ru##.shareblock
 
 iamondemand.com##.elementor-background-overlay
 iamondemand.com##.author-wrapper
@@ -30319,6 +30330,7 @@ technipages.com##.user-profile.widget
 technoavia.ru##.Agreement
 technoavia.ru##[class^=PageMessage]
 technoavia.ru##[class^=UiKitButtonScrollUp]
+technoavia.ru##[class^=CityConfirmTooltip]
     ! top
 technoavia.ru##[class^=UiAppHeaderLight]:style(position:static !important)
     ! banners and promos
