@@ -887,13 +887,14 @@ _adverts.js  # from EasyList
 /banery/*
 /%21banery/*
 !old ver: /banner*$important,domain=~archive.org|~doshirak.com|~mts-link.ru|~sberbank.ru|~webinar.ru - this one sometimes doesn't work. So, after experiments, adding $all parameter to it. Update: maybe asterisk was needed
-/banner*$all,important,domain=~aliexpress.*|~archive.org|~bitrix24.*|~doshirak.com|~gosuslugi.ru|~ktalk.ru|~livejournal.com|~mts-link.ru|~qwen.ai|~sberbank.ru|~sbis.ru|~webinar.ru|~wildberries.*
+/banner*$all,important,domain=~aliexpress.*|~archive.org|~bitrix24.*|~doshirak.com|~github.com|~githubassets.com|~gosuslugi.ru|~ktalk.ru|~livejournal.com|~mts-link.ru|~qwen.ai|~sberbank.ru|~sbis.ru|~webinar.ru|~wildberries.*
     ! Exclusions:
     ! aliexpress.* - internal banners module
     ! bitrix24 - internal banners module. But, just to be sure:
         ||bitrix24.com/*/banner$3p
         ||bitrix24.net/*/banner$3p
         ||bitrix24.ru/*/banner$3p
+    ! github - githubassets.com/assets/BannerStackOutlet-...js
     ! gosuslugi.ru - rus gov service portal
     ! ktalk.ru - internal banners on a webinar service
     ! livejournal.com - rus blog service, merged css
