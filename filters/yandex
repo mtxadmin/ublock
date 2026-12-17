@@ -714,6 +714,8 @@ dzen.ru##.article-image-item__background
 
 ||static-mon.yandex.net/static/main.js$important  # from RU AdList, modified
 !||static-mon.yandex.net  # and don't block it whole
+||ya.ru/static-mon/
+||yandex.ru/static-mon/
 
 ||dialogs.s3.yandex.net/badges/$image
 
@@ -769,7 +771,10 @@ ya.ru,yandex.*##.init__age
 ||yandex.net/get-direct$important
 
 ||ya.ru/portal/*feed_geo=  # Ru AdList rule
-||ya.ru/portal/flagman/flags  # some ids
+||ya.ru/portal/flagman/  # tracking pings
+    ! ||ya.ru/portal/flagman/flags  # some ids
+||yandex.ru/portal/set/any?  # tracking gifs
+||ya.ru/portal/set/any  # tracking gifs
 
 ! from AdGuard and Ru AdList
 ya.ru,yandex.*##div[id^="BlogPost"][data-state*="/promo/popup/"]
@@ -877,6 +882,7 @@ yandex.*,ya.ru##.alice-fab
 yandex.*,ya.ru###alice-fab
 yandex.*,ya.ru##.alice-fab__promo
 yandex.*,ya.ru##.AliceFabButton
+yandex.*,ya.ru##.alice-ai-button__wrapper
 
 yandex.*,ya.ru##.YndxBug
 
@@ -925,6 +931,10 @@ ya.ru,yandex.*##.floating-links
 !||avatars.mds.yandex.net/get-zen_doc/$image - don't. It is not only avatars, it is main pictures as well
 
 ya.ru,yandex.*##.card-banner-view
+
+! banners
+ya.ru##.masonry-feed
+yandex.ru##.masonry-feed
 
 dzen.ru,zen.yandex.*##.article-render__block_embed
 
