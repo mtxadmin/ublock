@@ -28674,6 +28674,9 @@ sotosstore.ru##.sidebar-edges
     ! ||api-v*.soundcloud.com/audio-ads?  # Adguard rule
 ||soundcloud.com/errors
 ||soundcloud.com/report-errors
+    ! popups
+soundcloud.com##.webAuthContainerWrapper
+soundcloud.com##.g-backdrop-filter-grayscale.showBackground.modalWhiteout.g-z-index-modal-background.auth-modal.modal
     ! top
 soundcloud.com##.l-top:style(position:static !important)
 soundcloud.com##.l-fixed-top-one-column:style(padding-top:0px !important)
@@ -30049,10 +30052,10 @@ tabasco.com##+js(rc, product__header-image)
 tachka.ru##.sidebar
 
     ! banners and promos
-tadviser.com##noindex > nofollow
-tadviser.com###ta-header-middle
+tadviser.com,tadviser.ru##noindex > nofollow
+tadviser.com,tadviser.ru###ta-header-middle
     ! other
-tadviser.ru##.abcfc
+tadviser.com,tadviser.ru##.abcfc
 
 take-profit.org###quotes
 take-profit.org##.info-line
