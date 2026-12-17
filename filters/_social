@@ -638,6 +638,13 @@ connect.ok.ru$important  # from hpHosts, EasyList  # moved to _telemetry
 ! don't block, it needed by embedded video player
 !ok.ru/res/js/
 ||ok.ru/web-api/pixel
+||ok.ru/web-api/v2/web-vitals/send  # suspicious posts
+||ok.ru/web-api/upms  # suspicious posts
+||ok.ru/web-api/v2/resource-timings/send  # suspicious posts
+||ok.ru/web-api/pts/webpush/
+||ok.ru/res/outgoing-domain-worker.js
+||ok.ru/web-api/v2/resource-timings/
+||ok.ru/web-api/v2/clientPms/  # suspicious posts
 !
 ! cosmetic filters
 ! general first, specific last
