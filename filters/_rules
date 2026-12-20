@@ -1793,7 +1793,8 @@ _rebid.js  # from EasyList
     ! splav.ru - main content (.marketing-text in reviews)
     ! treblo.com - main content (.marketing-root)
     ! zenkit.com - .zenkit-register-marketing-consent on reg
-##[id*="marketing"]:not(html):not(body):not(article)
+##[id*="marketing"]:not(html):not(body):not(article):not(##[id=marketing_consent])
+    ! id=marketing_consent - по умолчанию включенные галки во всяких регистрациях. Попадалось несколько раз in the wild
 ##[class*="motivation"]:not(html):not(body):not(article)
 ##[id*="motivation"]:not(html):not(body):not(article)
 ! .js-rtb-partner is a subclass on shops on tiu.ru engine
