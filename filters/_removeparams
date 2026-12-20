@@ -1278,12 +1278,11 @@ $removeparam=oref
     ! $removeparam=oref,domain=defenseone.com|govexec.com|nextgov.com|route-fifty.com  # from Adguard
 
 $removeparam=origin,domain=~id.vk.com|~id.vk.ru|~rzd.ru|~stripe.com|~yandex.ru|~yandex.com
+$removeparam=Origin,domain=~id.vk.com|~id.vk.ru|~rzd.ru|~stripe.com|~yandex.ru|~yandex.com
     ! Exclusions:
     !@@$removeparam=origin,domain=vk.com,to=id.vk.com  # VK login with QR
     ! id.vk.ru (earlier id.vk.com): VK shit, seems needed, not only on VK
     ! rzd.ru - origin is "where from"
-$removeparam=Origin
-    ! Exclusions:
     ! yandex.ru/maps - possible error
         ! but: 
         ||plus.yandex.*^$removeparam=origin  # from Adguard
