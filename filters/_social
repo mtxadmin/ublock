@@ -385,35 +385,60 @@ facebook.com##[class^=__fb-light-mode]
 _vkontakte.png  # from Ru AdList
 ||userapi.com/js/api/$domain=~vk.com,important
 @@calls.okcdn.ru$domain=vk.com|vk.ru
+!! 2025: vk.com->vk.ru
 ||vk.com/feed2.php$third-party
+||vk.ru/feed2.php$third-party
 ||vk.com/js^$third-party,important,domain=~senler.ru|~vse.fm
+||vk.ru/js^$third-party,important,domain=~senler.ru|~vse.fm
 ||vk.com/js/api/openapi.js$third-party,important,domain=~senler.ru|~vse.fm  # disabled rule from AdList RU
+||vk.ru/js/api/openapi.js$third-party,important,domain=~senler.ru|~vse.fm  # disabled rule from AdList RU
 ||vk.com/js/al/aes_light.js$third-party  # from Adguard
+||vk.ru/js/al/aes_light.js$third-party  # from Adguard
 ||vk.com/js/al/mrtarg.js  # "banners to inspect"
+||vk.ru/js/al/mrtarg.js
 ||vk.com/js/cmodules/web/notifier$third-party
+||vk.ru/js/cmodules/web/notifier$third-party
 ||vk.com/dist/web/chunks/ny-  # new year trash
+||vk.ru/dist/web/chunks/ny-
 ||vk.com/dist/web/jobs_devtools_notification  # spam to console
+||vk.ru/dist/web/jobs_devtools_notification
 ||vk.com/dist/web/performance_observers
+||vk.ru/dist/web/performance_observers
 ||vk.com/dist/web/raven_logger
+||vk.ru/dist/web/raven_logger
 ||vk.com/dist/sw/sw$script  # 2025
+||vk.ru/dist/sw/sw$script
 ||vk.com/dist/web/error_monitoring  # 2025
+||vk.ru/dist/web/error_monitoring
 ||vk.com/dist/web/ads$script  # 2025
+||vk.ru/dist/web/ads$script
 ||vk.com/method/statevents$important
+||vk.ru/method/statevents$important
 ||vk.com/mp3/bb*.mp3  # https://vk.com/mp3/bb2.mp3
+||vk.ru/mp3/bb*.mp3
 ||vk.com/rtrg?  # from EasyPrivacy
+||vk.ru/rtrg?
 ||vk.com/share.php$third-party  # from Adguard
+||vk.ru/share.php$third-party
 ||vk.com/videostats.php?  # from Ru AdList
+||vk.ru/videostats.php?
 ||vk.com/vkid$3p
     ! ||vk.com/vkid/*/button_one_tap_auth_widget.js$3p
 ||vk.ru/vkid$3p  # Yes, it's 2025 and third-party id.vk.ru/vkid_sdk_get_config
 id.vk.com$3p  # более распространенный метод
-id.vk.ru$3p
+!id.vk.ru$3p
     ! ||id.vk.ru/stat_events$3p
     ! ||id.vk.ru/vkid_sdk_get_config
+! Update 2026: now not only vk
+id.vk.ru$domain=~vk.ru|~mail.ru|ok.ru
 api.vk.com$3p  # туда же, виджеты всякие
+api.vk.ru$3p
 ||vk.com/widget_$domain=~vk.com,important  # modified filter from Adguard
+||vk.ru/widget_$domain=~vk.ru,important
 ||vk.com/widget_comments.php$domain=~vk.com,important
+||vk.ru/widget_comments.php$domain=~vk.ru,important
 ||vk.com/widget_community.php$domain=~vk.com,important
+||vk.ru/widget_community.php$domain=~vk.ru,important
 !
 ! cosmetic filters
 ! general first, specific last
@@ -430,36 +455,43 @@ vk.com,vk.ru##+js(href-sanitizer, a[href*="/away.php?to="], ?to)
 !
 ! popup class. In general, do not block it, popups are used in GUI
 !vk.com###box_layer_wrap
-vk.com###box_layer_wrap:has(.UnauthActionBoxContainer)
+vk.com,vk.ru###box_layer_wrap:has(.UnauthActionBoxContainer)
 ||vk.com/images/layer_bg_black.png
-vk.com##.UnauthActionBoxContainer
-vk.com###notifiers_wrap
+||vk.ru/images/layer_bg_black.png
+vk.com,vk.ru##.UnauthActionBoxContainer
+vk.com,vk.ru###notifiers_wrap
 !
 ! this is empty backdrop, safe to remove
-vk.com###box_layer_bg
+vk.com,vk.ru###box_layer_bg
 !
-!vk.com##.scroll_fix_wrap - don't, that's not
+!vk.com,vk.ru##.scroll_fix_wrap - don't, that's not
 ! is in Ru AdList and Adguard
-vk.com###cookies_policy_wrap
+vk.com,vk.ru###cookies_policy_wrap
 ! Ru AdList exclusion
-vk.com#@#div[id$="notifiers_wrap"]
-vk.com##.FCPanel
+vk.com,vk.ru#@#div[id$="notifiers_wrap"]
+vk.com,vk.ru##.FCPanel
     ! banners and promos
-vk.com##.audio_promo
+vk.com,vk.ru##.audio_promo
     ! share scripts and buttons
 ! here will be some exclusion sites, yes
 ! Ru Adlist and Fanboy's rule
 ##a[onclick^="window.open('http"][onclick*="://vk.com/share.php?"]
+##a[onclick^="window.open('http"][onclick*="://vk.ru/share.php?"]
 ! from Fanboy's
 ##a[href^="//vk.com/share.php?"]
+##a[href^="//vk.ru/share.php?"]
 ! from Adguard
 ##a[href^="//vk.com/share.php"]
+##a[href^="//vk.ru/share.php"]
 ! also, is in Fanboy's (maybe duplicate)
 ##a[href^="http://vk.com/share.php?"]
+##a[href^="http://vk.ru/share.php?"]
 ! is in Adguard
 ~votesmart.appspot.com##a[href^="https://vk.com/share.php"]
+~votesmart.appspot.com##a[href^="https://vk.ru/share.php"]
 ! from Fanboy's
 ~votesmart.appspot.com##a[href^="https://vk.com/share.php?"]
+~votesmart.appspot.com##a[href^="https://vk.ru/share.php?"]
 ! is in Adguard
 ##a[href^="http://vkontakte.ru/share.php"]
 ! is in Ru AdList and Fanboy's
@@ -471,16 +503,20 @@ vk.com##.audio_promo
 ##a[title="ВКонтакте"]
 ! is in Adguard
 vk.com##.OldBrowser
+vk.ru##.OldBrowser
 ||vk.com/badbrowser_stat
+||vk.ru/badbrowser_stat
     ! promos
 vk.com###groups_donut_module
+vk.ru###groups_donut_module
 vk.com###donation_app_widget
+vk.ru###donation_app_widget
     ! other
-~vk.com,~belarus2020.org##[class$="-vk"]:not(html):not(body):not(article)
-~vk.com##[id$="-vk"]:not(html):not(body):not(article)
+~vk.com,~vk.ru,~belarus2020.org##[class$="-vk"]:not(html):not(body):not(article)
+~vk.com,~vk.ru##[id$="-vk"]:not(html):not(body):not(article)
 !
 ! Notifications: title is flickering. Very annoying.
-!vk.com##+js(set, document.title, undefined)
+!vk.com,vk.ru##+js(set, document.title, undefined)
 ! update: this triggers inner script error on VK. Disabled. No flickering now, but maybe todo
 !
 ! is in Ru AdList
@@ -514,30 +550,30 @@ vk.com###donation_app_widget
 ! from Ru AdList
 ###vk_like
 ! from Ru AdList
-~vk.com###vkMsg
+~vk.com,~vk.ru###vkMsg
 ! is in Ru AdList and Fanboy's
 ##.vkontakte
 ###vkontakte
 ! from Ru AdList
 ###vkshare0
 ! from Ru AdList
-~vk.com###vk_subscribe
+~vk.com,~vk.ru###vk_subscribe
 ##.vk-white-icon
 ! from Adguard
-vk.com##+js(set-constant, noAdsAtAll, true)
+vk.com,vk.ru##+js(set-constant, noAdsAtAll, true)
 ! is in Adguard
-vk.com###ads_left
+vk.com,vk.ru###ads_left
 ! vk.com###bottom_nav  # test remove 2020-07
 ! vk.com###index_footer_wrap  # test remove 2020-07
 ! vk.com###layer_bg  # test remove 2020-07
 ! is in Adguard and EasyList
-vk.com###system_msg
-vk.com##.PushNotifierPopup__popup-box_type--suggest
-vk.com##.article_layer__top_actions
-vk.com##.article_layer__up
-vk.com##.article_layer__simple_footer
+vk.com,vk.ru###system_msg
+vk.com,vk.ru##.PushNotifierPopup__popup-box_type--suggest
+vk.com,vk.ru##.article_layer__top_actions
+vk.com,vk.ru##.article_layer__up
+vk.com,vk.ru##.article_layer__simple_footer
 ! logo
-vk.com##.TopHomeLink
+vk.com,vk.ru##.TopHomeLink
 
 !
 !!
